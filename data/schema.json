@@ -1,0 +1,58 @@
+{
+  "repo": "china-product-recalls-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "china_product_recalls_dataset.parquet",
+      "rows": 5779,
+      "bytes": 2805025,
+      "columns": [
+        {
+          "column": "类别",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "日期",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "生产者",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "产品",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "品牌",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "型号",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "数量",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "缺陷",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "原文",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "出处",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "链接",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
