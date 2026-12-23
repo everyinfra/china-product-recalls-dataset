@@ -68,7 +68,7 @@ sample = pd.read_csv("data/sample_1k.csv")
 
 ## Need Live / Today's Fresh Data?
 
-This repository ships historical cleaned snapshots in Parquet for free. Monitor live product reviews, defect complaints, and e-commerce listings across 121 platforms.
+This repository ships historical cleaned snapshots in Parquet for free. Monitor live product reviews, defect complaints, and e-commerce listings across 156 platforms (1,595 APIs).
 
 ```bash
 export EVERYINFRA_API_KEY="your_key"   # Free starter tier: https://everyinfra.com/?ref=g3-gh-recall-a&utm_source=github&utm_medium=dataset&utm_campaign=china-product-recalls-dataset
